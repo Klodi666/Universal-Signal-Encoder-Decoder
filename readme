@@ -1,0 +1,28 @@
+Universal Signal Messenger is a Python-based covert communication tool that converts text into a unique visual signal format using dots (•) and lines (_). It also supports secure, password-protected messaging using strong AES-GCM encryption.
+
+This project is designed for experimenting with alternative encoding systems and secure message transmission in a simple, human-readable signal form.
+
+Features
+🔄 Text ↔ Signal Encoding
+Convert plain text into a visual signal format and decode it back.
+🔐 Secure Encryption Mode
+Protect messages using AES-GCM encryption with a passphrase.
+🧠 Custom Signal Language
+Binary data is represented using:
+• = 1
+_ = 0
+🧩 Start / End Markers
+Structured signal format for reliable decoding.
+💻 Interactive CLI Interface
+Easy-to-use command-line menu for all operations.
+
+How It Works
+Text is converted into bytes.
+Bytes are transformed into binary.
+Binary is encoded into a visual signal (• and _).
+(Optional) Messages are encrypted using AES-GCM before encoding.
+
+
+git clone https://github.com/Klodi666/Universal-Signal-Encoder-Decoder
+cd universal-signal-messenger
+pip install cryptography
